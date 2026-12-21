@@ -1,0 +1,8 @@
+[
+ {"id":693134,"title":"Dune: Part Two","poster_path":null,"vote_average":8.2,"release_date":"2024-02-28","overview":"Paul Atreides unites with Chani and the Fremen while seeking revenge against the conspirators who destroyed his family.","genre_names":["Science Fiction","Adventure"]},
+ {"id":872585,"title":"Oppenheimer","poster_path":null,"vote_average":8.1,"release_date":"2023-07-19","overview":"The story of J. Robert Oppenheimer and the creation of the atomic bomb.","genre_names":["Drama","History"]},
+ {"id":27205,"title":"Inception","poster_path":null,"vote_average":8.4,"release_date":"2010-07-15","overview":"A thief who steals secrets through dreams is given the task of planting an idea in a target's mind.","genre_names":["Action","Science Fiction"]},
+ {"id":157336,"title":"Interstellar","poster_path":null,"vote_average":8.4,"release_date":"2014-11-05","overview":"A team of explorers travels through a wormhole in space to ensure humanity's survival.","genre_names":["Adventure","Drama"]},
+ {"id":550,"title":"Fight Club","poster_path":null,"vote_average":8.4,"release_date":"1999-10-15","overview":"An insomniac office worker and a soap maker form an underground fight club.","genre_names":["Drama"]},
+ {"id":414906,"title":"The Batman","poster_path":null,"vote_average":7.7,"release_date":"2022-03-01","overview":"Batman investigates corruption in Gotham City while hunting a serial killer known as the Riddler.","genre_names":["Crime","Mystery"]}
+]
